@@ -2,6 +2,8 @@
 
 A Semester 1 computer science project that uses **OpenCV**, **principal component analysis (PCA)** and **nearest-neighbor matching** to explore face recognition in Streamlit.
 
+[**Open Live Demo**](https://kavin-face-recognition.streamlit.app/)
+
 ## Try the demo
 
 1. Select **Synthetic demo** in the sidebar.
