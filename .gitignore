@@ -1,0 +1,13 @@
+# Local training data and generated output
+/[Dd]ataset/
+/output/
+/*.docx
+
+# Python and local configuration
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.streamlit/secrets.toml
